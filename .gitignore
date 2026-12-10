@@ -1,0 +1,41 @@
+# Per-app dependencies only; keep lockfiles and test source tracked.
+node_modules/
+**/node_modules/
+
+# Local environment files (commit templates only).
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Build and coverage output.
+dist/
+**/dist/
+build/
+**/build/
+coverage/
+**/coverage/
+.nyc_output/
+**/.nyc_output/
+
+# Logs and local data.
+*.log
+npm-debug.log*
+*.sqlite
+*.db
+
+# Hosting, tooling caches, and editor/OS files.
+.vercel/
+.render/
+.cache/
+**/.cache/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# npm cache (never part of the source repository)
+.npm/
+
+# Generated patch/delivery archives
+*.zip
